@@ -171,7 +171,7 @@ class VBSSensorCharacterization:
                 "message": "!!!!"    ,
                 "commands": sum([self.create_step_commands_minimal(2 * 5, value=-28) for _ in range(30)], []),  
                 "user_input": None
-            },
+            }, # 1 / 200 * 1 / 17.2 * 2 ...
             {
                 "message": "!!!!"    ,
                 "commands": sum([self.create_step_commands_minimal(2 * 5, value=28) for _ in range(30)], []),  
